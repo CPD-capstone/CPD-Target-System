@@ -15,8 +15,9 @@
 // BOTTOM of the PCB -- check them there before wiring.
 // None of GPIO 10-14 is a strapping pin on the S3, and none is used by flash or PSRAM.
 // Keep the 10k pull-ups on both CS lines so the expanders stay deselected at boot.
-// NOTE: the range wiring diagram (docs/architecture) must match these pins. If the two
-// ever disagree, THIS FILE is authoritative.
+// NOTE: the final wiring diagram (docs/architecture/CPD_Range_Diagram_Final.pdf) shows
+// these SPI pins. It labels relay modules #1 and #2 the other way round from the channel
+// map below. THIS FILE is authoritative.
 // Pins to AVOID on the ESP32-S3-DevKitC-1:
 //   - GPIO 26-32: SPI flash / PSRAM (not on the headers on most modules)
 //   - GPIO 33-37: octal PSRAM (this board is an N16R8 module, so these are NOT usable)
@@ -45,11 +46,11 @@
 // SRD-05VDC-SL-C, opto-isolated, VCC-JD-VCC jumper removed). These energize a relay
 // when its IN pin is pulled LOW (active-low). hal.cpp applies this in ONE place
 // (writeOutputs()); everything else in the firmware works in "1 = energized = target
-// facing" terms. Set to 0 only if a bench test shows the boards are active-high.
-// TODO: bench-verify -- with the board powered, tie one IN pin to GND; the relay
-// should click if this is correct.
+// facing" terms.
+// Bench-verified: the boards are active-low (IN pulled LOW = relay on), and relays switch
+// the right way from the web UI.
 //
-// All three relay boards are to be physically matched so one setting covers all of them.
+// All three relay boards are physically matched, so one setting covers all of them.
 //
 // This setting only covers the ELECTRICAL polarity of the relay inputs. The air lines are
 // plumbed so an UNPOWERED valve HIDES its target (verified), which is what makes the
