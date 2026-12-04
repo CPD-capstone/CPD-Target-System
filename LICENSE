@@ -1,0 +1,37 @@
+Copyright (c) 2026 Joey Borrelli, Luke Sapp, Vidhula Oviya Vasanthan,
+Isaac Brown, and Connor Smith. All rights reserved.
+
+PROPRIETARY SOFTWARE LICENSE
+
+This software and its associated documentation (the "Software") are the
+copyright of the individuals named above (the "Authors"). The Software is
+made visible on GitHub for viewing only.
+
+1. No license is granted. Except as expressly stated in a separate written
+   agreement signed by the Authors, no person or organization may use, copy,
+   modify, merge, publish, distribute, sublicense, sell, or otherwise exploit
+   the Software, in whole or in part, in source or compiled form.
+
+2. No commercial use. Without the Authors' prior written permission, no one
+   may use the Software, or anything derived from it, to generate revenue or
+   to provide paid products or services, or install it in any system for
+   which anyone is paid.
+
+3. Viewing. Anyone may read the source code in this repository for
+   evaluation purposes only. GitHub's Terms of Service allow forking within
+   GitHub; a fork carries no additional rights under this license.
+
+4. Third-party components. The Software may include or depend on third-party
+   libraries (for example ESPAsyncWebServer and SortableJS). Those components
+   remain under their own licenses, and this notice does not apply to them.
+
+5. Written agreements. Rights to use the Software may be granted only by a
+   written agreement signed by all of the Authors. Any such grant applies only
+   to the person or organization named in it.
+
+6. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING
+   FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE. THIS SOFTWARE
+   CONTROLS PNEUMATIC EQUIPMENT AND IS NOT CERTIFIED FOR SAFETY-CRITICAL USE.
