@@ -15,7 +15,7 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 - Filter the target display by number or range, hide unavailable targets, and switch between grid and list views.
 - Mark a target unavailable in **Settings**. It is shown as defective and excluded from drills and manual commands.
 
-<img width="1280" height="1100" alt="drill-and-manual-mode" src="https://github.com/user-attachments/assets/5c43b097-06f0-4fc4-8184-8dd753b1ffa7" />
+<img width="1280" height="1100" alt="range-control" src="https://github.com/user-attachments/assets/a4fa6274-4559-4337-9086-0b7a94d3fe26" />
 
 ## Run and Manage Drills
 
@@ -27,7 +27,7 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 - See the current drill, stage, target positions, and remaining delay time.
 - Set an instant, fixed, or random countdown before a drill starts or resumes. Cancel the countdown before it sends a command.
 
-<img width="1280" height="1000" alt="drill-builder" src="https://github.com/user-attachments/assets/f3d9ab48-4ce1-4576-b6de-f26895c0ad72" />
+<img width="1280" height="1000" alt="drill-builder" src="https://github.com/user-attachments/assets/112efa09-43c4-4358-95c7-f2225f30e1fa" />
 
 
 ## Record Qualification Results
@@ -38,7 +38,7 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 - Review officer averages, top scores, and attempt counts for the last 12 months.
 - Export selected qualification results as a PDF.
 
-<img width="1280" height="1000" alt="qualification-results" src="https://github.com/user-attachments/assets/edf5077a-73d6-4511-aa82-5945cbb80c6f" />
+<img width="1280" height="1000" alt="qualification-results" src="https://github.com/user-attachments/assets/71794e0b-5ef3-4f73-8123-620151fefed3" />
 
 
 ## Settings and Connection
@@ -49,7 +49,7 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 - The web interface and supporting assets are stored on the controller for use without an internet connection.
 - View controller connection quality and hardware availability.
 
-<img width="1280" height="1100" alt="settings-connection" src="https://github.com/user-attachments/assets/3a846ef6-b90c-4944-8b47-cb4b2309d336" />
+<img width="1280" height="1100" alt="settings-connection" src="https://github.com/user-attachments/assets/5900b419-8ee6-43ee-9f5b-6052f14feb82" />
 
 ## Hardware
 
