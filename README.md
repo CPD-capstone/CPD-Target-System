@@ -10,21 +10,25 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 ## Control Targets
 
 - Raise or hide individual targets, or control groups using **All**, **Odd**, **Even**, and **Random**.
-- Turn on **Manual Mode** before using the target controls.
-- Choose which targets to use when starting a drill: all, odd, even, or individual targets.
-- Filter the target display by number or range, hide unavailable targets, and switch between grid and list views.
+- Turn on **Manual Mode** before using the target controls. The manual target buttons stay hidden until it is on.
+- Choose which targets to use when starting a drill: all, odd, even, or individual targets. The last drill's targets are pre-selected, and the drill starts only after you confirm.
+- Filter the target display by number or range in the collapsible **View** section, hide unavailable targets, and switch between grid and list views.
 - Mark a target unavailable in **Settings**. It is shown as defective and excluded from drills and manual commands.
 
 <img width="1280" height="1100" alt="range-control" src="https://github.com/user-attachments/assets/a4fa6274-4559-4337-9086-0b7a94d3fe26" />
 
 ## Run and Manage Drills
 
-- Browse drills by type **Full Drills**, **Custom**, and **Stages** and filter by qualification.
-- Create and edit drills with a sequence builder. Add **Present**, **Hide**, **Delay**, **Pause**, and **Run Drill** steps.
+- Browse drills and filter them by qualification. The drill list on **Range Control** is grouped by qualification.
+- Add and delete custom qualifications with **Manage qualifications**. Pistol, Rifle, and SWAT are built in.
+- Create and edit drills with a sequence builder. Add **Present**, **Hide**, **Delay**, **Yield**, and **Run Drill** steps. A Yield waits for you to press Start before the drill continues.
 - Configure steps for all selected targets, specific targets, or a random number of targets.
+- Give a drill a description. It is shown on **Range Control** as the briefing, along with the stage about to run. The built-in Pistol, Rifle, and SWAT drills include the text of the department qualification sheets.
 - Combine saved drills into larger drills. Rename drills and remove drills that are no longer in use.
-- Start, pause, and resume a drill. Redo a paused stage without restarting the entire drill.
-- See the current drill, stage, target positions, and remaining delay time.
+- Start, pause, and resume a drill with one large **Start / Resume / Pause** button. **Stop** and **Reset** stay pinned to the bottom of the screen.
+- Go back, redo, or skip a stage, tap a part of the current stage, or jump to any stage or part, without restarting the drill. This works while the drill is running or paused.
+- See the current drill, stage, part, target positions, and remaining delay time. While a drill runs, the status bar stays pinned to the top and says what happens next.
+- The selected drill and its targets are kept when you switch pages.
 - Set an instant, fixed, or random countdown before a drill starts or resumes. Cancel the countdown before it sends a command.
 
 <img width="1280" height="1000" alt="drill-builder" src="https://github.com/user-attachments/assets/112efa09-43c4-4358-95c7-f2225f30e1fa" />
@@ -32,7 +36,7 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 
 ## Record Qualification Results
 
-- Add officers and custom qualification types.
+- The CPD officer roster is preloaded. Add officers, and edit their names and badge numbers in **Settings**.
 - Enter one or several dated scores for an officer.
 - Search results by officer name or badge number; filter by qualification, score, and date; and sort by score or date.
 - Review officer averages, top scores, and attempt counts for the last 12 months.
@@ -44,7 +48,9 @@ A web-based control and qualification-tracking system for the Cookeville Police 
 ## Settings and Connection
 
 - Change the **CPD Range Control** Wi-Fi password. Phones must reconnect after a password change.
-- Set a drill-start countdown separately on each phone.
+- Set a drill-start countdown separately on each phone. **Range Control** shows the current setting with a link to change it.
+- Adjust the target flip delay (how long a target takes to turn and face the shooter before drill timers start; default 0.3 s).
+- Choose the **Normal** or **Tactical** theme on each phone.
 - Drills, target availability, officers, qualifications, and scores are saved on the controller and shared across connected phones.
 - The web interface and supporting assets are stored on the controller for use without an internet connection.
 - View controller connection quality and hardware availability.
